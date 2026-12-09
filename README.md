@@ -4,7 +4,7 @@
 
 - 前端：Vue 3 + Vite + ECharts
 - 后端：Spring Boot 3 + MyBatis-Plus + MySQL + Redis + JWT + SSE
-- 设计：暖白 + 炭黑 + 低饱和暖金，黑白简约高级风
+
 
 ![工作台](screenshots/dashboard.png)
 
